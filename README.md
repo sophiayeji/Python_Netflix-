@@ -33,9 +33,12 @@ plt.xlabel('Duration (minutes)')
 plt.ylabel('Number of Movies')
 plt.show()
 
+duration = 100 
+
 #Filter for the short action movies 
 #1) action movies
 action_movies_1990s = netflix_movie_90s[netflix_movie_90s["genre"] == "Action"]
 #2) count the number of less than 90min
-short_movies_count = (action_movies_1990s["duration"] < 90).sum()
-print(short_movies_count)
+
+short_movie_count = (action_movies_1990s["duration"] < 90).sum()
+print(short_movie_count)
